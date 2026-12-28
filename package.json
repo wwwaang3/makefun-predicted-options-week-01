@@ -1,0 +1,16 @@
+{
+  "name": "kestrel-vol-surface",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node main.ts",
+    "dry-run": "node bot/runner.mjs --dry-run",
+    "live": "node bot/runner.mjs --live",
+    "backtest": "node bot/backtest.mjs"
+  }
+}

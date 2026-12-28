@@ -1,0 +1,9 @@
+# Secrets and local runtime state
+.env
+*.env
+.env.*
+*_state.json
+*.log
+node_modules/
+.DS_Store
+*.tar.gz
